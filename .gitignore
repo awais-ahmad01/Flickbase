@@ -6,7 +6,6 @@
 .pnp.js
 /client/.eslintcache
 .eslintcache
-.env
 
 # testing
 /coverage
@@ -25,3 +24,8 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
